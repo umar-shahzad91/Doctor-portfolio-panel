@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 70" fill="none" width="100%" height="100%">
+  <defs>
+    <!-- Glowing Soft Emerald Shadow Filter -->
+    <filter id="emeraldGlow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="0" stdDeviation="6" flood-color="#10b981" flood-opacity="0.45" />
+      <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#059669" flood-opacity="0.3" />
+    </filter>
+  </defs>
+
+  <!-- Green Rounded Badge with Glow -->
+  <g filter="url(#emeraldGlow)">
+    <rect x="8" y="7" width="56" height="56" rx="16" fill="#00875a" />
+  </g>
+
+  <!-- White Stethoscope Icon inside Badge -->
+  <g transform="translate(19, 18)" stroke="#ffffff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <!-- Binaural Tubes and Earpieces -->
+    <path d="M4.5 3C4.8 2.5 5.5 2 6.5 2H7.5C8.5 2 9 2.5 9 3" />
+    <path d="M7 2V10C7 14 9.5 17 14 17C18.5 17 21 14 21 10V2" />
+    <path d="M19 3C19.5 2.5 20.2 2 21.2 2H22.2C23.2 2 23.7 2.5 23.7 3" />
+    <!-- Flexible Tube Loop -->
+    <path d="M14 17V19C14 24 18 28 23 28C28 28 31 24 31 19V14" />
+    <!-- Chestpiece / Diaphragm -->
+    <circle cx="31" cy="11.5" r="3.2" fill="#00875a" stroke="#ffffff" stroke-width="2.6" />
+  </g>
+
+  <!-- Brand Typography -->
+  <text x="76" y="36" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="22" font-weight="900" fill="#0b1727" letter-spacing="-0.4">
+    Dr. Ghulam Abbas Gill
+  </text>
+  <text x="76" y="55" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="11.5" font-weight="800" fill="#00875a" letter-spacing="1">
+    FCPS GASTROENTEROLOGY &amp; ENDOSCOPY
+  </text>
+</svg>

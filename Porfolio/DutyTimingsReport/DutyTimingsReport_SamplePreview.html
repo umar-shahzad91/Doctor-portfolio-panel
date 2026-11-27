@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <title>DUTY TIMINGS – GOLF CLUB ADMINISTRATION STAFF</title>
+    <style>
+        @page {
+            size: A4 portrait;
+            margin: 12mm 10mm 12mm 10mm;
+        }
+        * {
+            box-sizing: border-box;
+            -webkit-print-color-adjust: exact;
+            print-color-adjust: exact;
+        }
+        body {
+            font-family: Arial, "Times New Roman", sans-serif;
+            font-size: 11.5px;
+            color: #000;
+            margin: 0;
+            background: #f1f5f9;
+        }
+        .toolbar {
+            position: sticky;
+            top: 0;
+            background: #0f172a;
+            color: #fff;
+            padding: 10px 20px;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            z-index: 1000;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.25);
+        }
+        .toolbar button {
+            background: #2563eb;
+            color: #fff;
+            border: none;
+            border-radius: 5px;
+            padding: 7px 16px;
+            font-size: 13px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+        .toolbar button:hover {
+            background: #1d4ed8;
+        }
+        .sheet {
+            width: 210mm;
+            min-height: 297mm;
+            margin: 18px auto;
+            background: #fff;
+            padding: 12mm 15mm;
+            box-shadow: 0 3px 15px rgba(0,0,0,0.12);
+        }
+        .report-header {
+            text-align: center;
+            margin-bottom: 16px;
+        }
+        .report-title {
+            font-size: 14px;
+            font-weight: bold;
+            margin: 0 0 4px 0;
+            letter-spacing: 0.5px;
+            text-transform: uppercase;
+        }
+        .report-subtitle {
+            font-size: 12px;
+            font-weight: bold;
+            margin: 0;
+            text-decoration: underline;
+        }
+        .dept-section {
+            margin-top: 14px;
+            page-break-inside: avoid;
+        }
+        .dept-title {
+            font-size: 11.5px;
+            font-weight: bold;
+            text-transform: uppercase;
+            text-decoration: underline;
+            margin-bottom: 4px;
+            letter-spacing: 0.3px;
+        }
+        .data-table {
+            width: 100%;
+            border-collapse: collapse;
+            border: 1px solid #000;
+            margin-bottom: 10px;
+        }
+        .data-table th, .data-table td {
+            border: 1px solid #000;
+            padding: 3px 6px;
+            font-size: 11px;
+        }
+        .data-table th {
+            font-weight: bold;
+            background-color: #fafafa;
+            text-align: center;
+        }
+        .col-sno {
+            text-align: center;
+            width: 45px;
+        }
+        .col-code {
+            text-align: center;
+            width: 85px;
+        }
+        .col-name {
+            text-align: left;
+            padding-left: 8px !important;
+        }
+        .col-timings {
+            text-align: center;
+            width: 230px;
+            white-space: nowrap;
+        }
+        .col-offday {
+            text-align: center;
+            width: 105px;
+        }
+        @media print {
+            body {
+                background: #fff;
+            }
+            .no-print {
+                display: none !important;
+            }
+            .sheet {
+                width: 100%;
+                min-height: auto;
+                margin: 0;
+                padding: 0;
+                box-shadow: none;
+            }
+            .dept-section {
+                page-break-inside: avoid;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="toolbar no-print">
+        <button onclick="window.print()">🖨️ Print Report</button>
+        <button onclick="window.close()">Close</button>
+        <span style="color:#94a3b8;font-size:12px;margin-left:auto;">Sample visual preview matching Image 1</span>
+    </div>
+
+    <div class="sheet">
+        <div class="report-header">
+            <h1 class="report-title"><u>DUTY TIMINGS – GOLF CLUB ADMINISTRATION STAFF</u></h1>
+            <h2 class="report-subtitle">From 21st October to 20th November, 2026</h2>
+        </div>
+
+        <!-- GOLF OFFICE -->
+        <div class="dept-section">
+            <div class="dept-title"><u>GOLF OFFICE</u></div>
+            <table class="data-table">
+                <thead>
+                    <tr>
+                        <th class="col-sno">S.#</th>
+                        <th class="col-code">Code no</th>
+                        <th style="text-align: left; padding-left: 8px;">Name</th>
+                        <th class="col-timings">Duty Timings</th>
+                        <th class="col-offday">Off Day</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td class="col-sno">1</td>
+                        <td class="col-code">4022</td>
+                        <td class="col-name">TAIMOOR ANWAR<br/><small>(Deputy Manager Golf)</small></td>
+                        <td class="col-timings">0900 to 1700 Hrs<br/><small>(As on required basis)</small></td>
+                        <td class="col-offday">Saturday</td>
+                    </tr>
+                    <tr>
+                        <td class="col-sno">2</td>
+                        <td class="col-code">1083</td>
+                        <td class="col-name">MUHAMMAD SHAHZAD</td>
+                        <td class="col-timings">1500 to 2300 Hrs</td>
+                        <td class="col-offday">Sunday</td>
+                    </tr>
+                    <tr>
+                        <td class="col-sno">3</td>
+                        <td class="col-code">4063</td>
+                        <td class="col-name">MUHAMMAD USMAN</td>
+                        <td class="col-timings">0700 to 1500 Hrs</td>
+                        <td class="col-offday">Tuesday</td>
+                    </tr>
+                    <tr>
+                        <td class="col-sno">4</td>
+                        <td class="col-code">1637</td>
+                        <td class="col-name">MUHAMMAD BILAL</td>
+                        <td class="col-timings">0700 to 1500 Hrs (Reliever)</td>
+                        <td class="col-offday">Monday</td>
+                    </tr>
+                    <tr>
+                        <td class="col-sno">5</td>
+                        <td class="col-code">1663</td>
+                        <td class="col-name">FAISAL MAHMOOD</td>
+                        <td class="col-timings">1200 to 2000 Hrs (Reliever)</td>
+                        <td class="col-offday">Sunday</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <!-- GREEN FEE -->
+        <div class="dept-section">
+            <div class="dept-title"><u>GREEN FEE</u></div>
+            <table class="data-table">
+                <thead>
+                    <tr>
+                        <th class="col-sno">S.#</th>
+                        <th class="col-code">Code no</th>
+                        <th style="text-align: left; padding-left: 8px;">Name</th>
+                        <th class="col-timings">Duty Timings</th>
+                        <th class="col-offday">Off Day</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td class="col-sno">6</td>
+                        <td class="col-code">0347</td>
+                        <td class="col-name">SHAHBAZ MASIH GILL</td>
+                        <td class="col-timings">0500 to 1300 Hrs</td>
+                        <td class="col-offday">Tuesday</td>
+                    </tr>
+                    <tr>
+                        <td class="col-sno">7</td>
+                        <td class="col-code">0338</td>
+                        <td class="col-name">MUHAMMAD ANWAR</td>
+                        <td class="col-timings">1300 to 2100 Hrs</td>
+                        <td class="col-offday">Saturday</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <!-- LOCKER ROOM -->
+        <div class="dept-section">
+            <div class="dept-title"><u>LOCKER ROOM</u></div>
+            <table class="data-table">
+                <thead>
+                    <tr>
+                        <th class="col-sno">S.#</th>
+                        <th class="col-code">Code no</th>
+                        <th style="text-align: left; padding-left: 8px;">Name</th>
+                        <th class="col-timings">Duty Timings</th>
+                        <th class="col-offday">Off Day</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td class="col-sno">8</td>
+                        <td class="col-code">0344</td>
+                        <td class="col-name">AHMAD MASIH</td>
+                        <td class="col-timings">0500 to 1300 Hrs</td>
+                        <td class="col-offday">Tuesday</td>
+                    </tr>
+                    <tr>
+                        <td class="col-sno">9</td>
+                        <td class="col-code">0336</td>
+                        <td class="col-name">LABAH MASIH</td>
+                        <td class="col-timings">1300 to 2100 Hrs</td>
+                        <td class="col-offday">Monday</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <!-- CADDIE MASTER -->
+        <div class="dept-section">
+            <div class="dept-title"><u>CADDIE MASTER</u></div>
+            <table class="data-table">
+                <thead>
+                    <tr>
+                        <th class="col-sno">S.#</th>
+                        <th class="col-code">Code no</th>
+                        <th style="text-align: left; padding-left: 8px;">Name</th>
+                        <th class="col-timings">Duty Timings</th>
+                        <th class="col-offday">Off Day</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td class="col-sno">10</td>
+                        <td class="col-code">2140</td>
+                        <td class="col-name">AHMAD ALI</td>
+                        <td class="col-timings">0500 to 1300 Hrs</td>
+                        <td class="col-offday">Sunday</td>
+                    </tr>
+                    <tr>
+                        <td class="col-sno">11</td>
+                        <td class="col-code">1423</td>
+                        <td class="col-name">SAFDAR GILL</td>
+                        <td class="col-timings">1300 to 2100 Hrs</td>
+                        <td class="col-offday">Wednesday</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <!-- TEE STARTER -->
+        <div class="dept-section">
+            <div class="dept-title"><u>TEE STARTER</u></div>
+            <table class="data-table">
+                <thead>
+                    <tr>
+                        <th class="col-sno">S.#</th>
+                        <th class="col-code">Code no</th>
+                        <th style="text-align: left; padding-left: 8px;">Name</th>
+                        <th class="col-timings">Duty Timings</th>
+                        <th class="col-offday">Off Day</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td class="col-sno">12</td>
+                        <td class="col-code">2224</td>
+                        <td class="col-name">MUBARIK SUBHANI</td>
+                        <td class="col-timings">0600 to 1400 Hrs</td>
+                        <td class="col-offday">Wednesday</td>
+                    </tr>
+                    <tr>
+                        <td class="col-sno">13</td>
+                        <td class="col-code">2225</td>
+                        <td class="col-name">YASAYAA HABIB</td>
+                        <td class="col-timings">1100 to 1900 Hrs</td>
+                        <td class="col-offday">Wednesday</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <!-- COURSE MARSHAL -->
+        <div class="dept-section">
+            <div class="dept-title"><u>COURSE MARSHAL</u></div>
+            <table class="data-table">
+                <thead>
+                    <tr>
+                        <th class="col-sno">S.#</th>
+                        <th class="col-code">Code no</th>
+                        <th style="text-align: left; padding-left: 8px;">Name</th>
+                        <th class="col-timings">Duty Timings</th>
+                        <th class="col-offday">Off Day</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td class="col-sno">14</td>
+                        <td class="col-code">2124</td>
+                        <td class="col-name">ABDUL QAYYUM</td>
+                        <td class="col-timings">0500 to 1300 Hrs</td>
+                        <td class="col-offday">Monday</td>
+                    </tr>
+                    <tr>
+                        <td class="col-sno">15</td>
+                        <td class="col-code">2146</td>
+                        <td class="col-name">MUHAMMAD ABID</td>
+                        <td class="col-timings">1000 to 1800 Hrs</td>
+                        <td class="col-offday">Thursday</td>
+                    </tr>
+                    <tr>
+                        <td class="col-sno">16</td>
+                        <td class="col-code">0485</td>
+                        <td class="col-name">SHAHZAD JOHN</td>
+                        <td class="col-timings">1100 to 1900 Hrs (Reliever)</td>
+                        <td class="col-offday">Friday</td>
+                    </tr>
+                    <tr>
+                        <td class="col-sno">17</td>
+                        <td class="col-code">2107</td>
+                        <td class="col-name">MUHAMMAD RIZWAN</td>
+                        <td class="col-timings">1000 to 1800 Hrs</td>
+                        <td class="col-offday">Monday</td>
+                    </tr>
+                    <tr>
+                        <td class="col-sno">18</td>
+                        <td class="col-code">2215</td>
+                        <td class="col-name">AMJAD KHAN</td>
+                        <td class="col-timings">1200 to 2000 Hrs</td>
+                        <td class="col-offday">Sunday</td>
+                    </tr>
+                    <tr>
+                        <td class="col-sno">19</td>
+                        <td class="col-code">1134</td>
+                        <td class="col-name">AMANAT ALI</td>
+                        <td class="col-timings">1200 to 2000 Hrs (Reliever)</td>
+                        <td class="col-offday">Thursday</td>
+                    </tr>
+                    <tr>
+                        <td class="col-sno">20</td>
+                        <td class="col-code">2151</td>
+                        <td class="col-name">GHULAM QADIR</td>
+                        <td class="col-timings">1100 to 1900 Hrs</td>
+                        <td class="col-offday">Wednesday</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <!-- ELECTRICIAN & HELPER -->
+        <div class="dept-section">
+            <div class="dept-title"><u>ELECTRICIAN & HELPER</u></div>
+            <table class="data-table">
+                <thead>
+                    <tr>
+                        <th class="col-sno">S.#</th>
+                        <th class="col-code">Code no</th>
+                        <th style="text-align: left; padding-left: 8px;">Name</th>
+                        <th class="col-timings">Duty Timings</th>
+                        <th class="col-offday">Off Day</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td class="col-sno">21</td>
+                        <td class="col-code">0555</td>
+                        <td class="col-name">SHABBIR HUSSAIN</td>
+                        <td class="col-timings">0900 to 1700 Hrs (Reliver)</td>
+                        <td class="col-offday">Sunday</td>
+                    </tr>
+                    <tr>
+                        <td class="col-sno">22</td>
+                        <td class="col-code">2336</td>
+                        <td class="col-name">MUHAMMAD ASIF</td>
+                        <td class="col-timings">0900 to 1700 Hrs</td>
+                        <td class="col-offday">Wednesday</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+    </div>
+</body>
+</html>
